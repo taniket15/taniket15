@@ -1,10 +1,10 @@
 # Hi, I'm Taniket 👋
 
-Product engineer with 7+ years building React and TypeScript applications and Ruby on Rails APIs, now building LLM applications: agents, retrieval-augmented generation (RAG) and evals.
+Product engineer with 8+ years building React and TypeScript applications and Ruby on Rails APIs, now building AI products: agents, retrieval-augmented generation (RAG) and evals.
 
-- 🔭 Most recently a Senior Frontend Engineer on an AI products team, shipping AI features end to end
-- 🤖 Currently building AI engineering projects from first principles: agent loops, RAG pipelines and the evals around them
-- 📍 Delhi, India · open to AI engineering and product engineering roles
+- ⚖️ Senior Frontend Engineer at **ParamAIQ**, building the frontend of an AI legal-research platform for Indian legal professionals
+- 🤖 On the side, building AI engineering projects from first principles: agent loops, RAG pipelines and the evals around them
+- 📍 Mumbai, India
 
 ## Featured projects
 
@@ -32,7 +32,13 @@ A Google Forms-style builder with a design mode and a fill mode (submit and expo
 
 ## Experience
 
-7+ years building product frontends and APIs for B2B SaaS, AI products and fintech, in senior engineer and tech lead roles. Some of the problems I've worked on:
+8+ years building product frontends and APIs for legal tech, B2B SaaS, AI products and fintech, in senior engineer and tech lead roles. Some of the problems I've worked on:
+
+**⚖️ Legal research is slow and scattered.** At ParamAIQ I'm building the frontend of an AI legal-research platform that brings case discovery, matter tracking across courts, statute research and drafting into one place, usable on desktop, phone and iPad.
+<sub>React · TypeScript · Vite · Playwright · Tiptap</sub>
+
+**🚦 A CI pipeline that slowed everyone down.** I sharded end-to-end tests across 4 device profiles, moved checks off merges and added a changed-tests-only local loop. CI runs went from **13 to 7 minutes (−45%)** and local checks from **~100 s to 20 s**.
+<sub>Playwright · GitHub Actions · Turborepo · pnpm</sub>
 
 **🔍 An AI feature users couldn't find.** Usage data showed people weren't discovering it. I redesigned it with product and design, then shipped it gradually behind feature flags so each step could be measured. Conversion went from **9% to 15–18%**.
 <sub>React · TypeScript · feature flags · experimentation</sub>
@@ -71,7 +77,7 @@ RAG · hybrid search (FAISS + BM25) · embeddings · ChromaDB · tool calling ·
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cruby%2Cdart%2Creact%2Credux%2Cnextjs%2Ctailwind%2Cmaterialui%2Crails%2Cnodejs%2Cpostgres%2Cflutter%2Cjest%2Cvitest%2Ccypress%2Caws%2Cgithubactions%2Cjenkins%2Cwebpack%2Cvite&perline=11&theme=dark" /><img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cruby%2Cdart%2Creact%2Credux%2Cnextjs%2Ctailwind%2Cmaterialui%2Crails%2Cnodejs%2Cpostgres%2Cflutter%2Cjest%2Cvitest%2Ccypress%2Caws%2Cgithubactions%2Cjenkins%2Cwebpack%2Cvite&perline=11&theme=light" alt="Python, TypeScript, JavaScript, Ruby, Dart, React, Redux, Next.js, Tailwind, Material UI, Rails, Node.js, PostgreSQL, Flutter, Jest, Vitest, Cypress, AWS, GitHub Actions, Jenkins, Webpack, Vite" /></picture>
 
-Also: RTK Query · Storybook · Playwright · React Native · Web Vitals · Claude Code · Cursor
+Also: RTK Query · Storybook · Playwright · Turborepo · pnpm · Tiptap · React Native · Web Vitals · Claude Code · Cursor
 
 ## Connect
 
